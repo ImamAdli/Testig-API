@@ -1,0 +1,25 @@
+{
+  "name": "ig-feed",
+  "version": "1.0.0",
+  "description": "Vanilla front-end with Node.js Express proxy for Instagram Graph API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --watch server.js --watch public --exec node server.js",
+    "fetch:ig": "node scripts/fetch-ig.js"
+  },
+  "keywords": ["instagram", "graph-api", "express", "vanilla"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "connect-livereload": "^0.6.1",
+    "livereload": "^0.9.3"
+  }
+}
